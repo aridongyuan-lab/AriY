@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ari Yuan | Coding Hub</title>
+
+    <!-- Google Font -->
+    < " href=>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
+            color:#f8fafc;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            padding:30px;
+        }
+
+        .container{
+            width:100%;
+            max-width:850px;
+            background:rgba(255,255,255,0.05);
+            border:1px solid rgba(255,255,255,0.08);
+            backdrop-filter:blur(12px);
+            border-radius:20px;
+            padding:60px 45px;
+            text-align:center;
+            box-shadow:0 20px 50px rgba(0,0,0,0.45);
+        }
+
+        .theme-tag{
+            display:inline-block;
+            padding:8px 18px;
+            margin-bottom:20px;
+            border-radius:999px;
+            background:#38bdf8;
+            color:#0f172a;
+            font-weight:600;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:20px;
+        }
+
+        p{
+            font-size:1.1rem;
+            line-height:1.8;
+            color:#cbd5e1;
+            max-width:650px;
+            margin:0 auto 40px;
+        }
+
+        .divider{
+            width:90px;
+            height:4px;
+            background:#38bdf8;
+            margin:0 auto 35px;
+            border-radius:10px;
+        }
+
+        footer{
+            color:#94a3b8;
+            font-size:0.95rem;
+            border-top:1px solid rgba(255,255,255,0.08);
+            padding-top:25px;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <div class="theme-tag">
+            Theme: [INSERT THEME]
+        </div>
+
+        <h1>Welcome to Ari Yuan</h1>
+
+        <div class="divider"></div>
+
+        <p>
+            Welcome to my master coding hub! This website is where I share my coding
+            projects, experiments, and creative ideas. Explore my work, follow my
+            progress, and discover what I'm building next.
+        </p>
+
+        <footer>
+            Created by Ari Yuan in 2026
+        </footer>
+    </main>
+
+</body>
+</html>
